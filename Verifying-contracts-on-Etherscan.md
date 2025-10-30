@@ -96,7 +96,7 @@ ETHERSCAN_API_KEY=deadbeefdeadbeefdeadbeef ./verify.sh $CHAIN_ID
 1. Similar to the previous section, export the deployment artifacts.
 
 ```sh
-pnpm cannon inspect cartesi-dave-consensus-factory:$VERSION \
+pnpm cannon inspect cartesi-dave-app-factory:$VERSION \
     --chain-id $CHAIN_ID \
     --write-deployments deployments/$CHAIN_ID
 ```
@@ -115,7 +115,7 @@ deployments_dir=${2:-deployments/$chain_id}
 
 # Ordered list of contracts
 contracts=(
-    DaveConsensusFactory
+    DaveAppFactory
 )
 
 for contract in "${contracts[@]}"; do
