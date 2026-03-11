@@ -29,12 +29,7 @@ contracts=(
     RiscVStateTransition
     CmioStateTransition
     CartesiStateTransition
-    TopTournament
-    TopTournamentFactory
-    MiddleTournament
-    MiddleTournamentFactory
-    BottomTournament
-    BottomTournamentFactory
+    Tournament
     CanonicalTournamentParametersProvider
     MultiLevelTournamentFactory
 )
